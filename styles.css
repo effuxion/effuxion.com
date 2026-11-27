@@ -88,6 +88,7 @@ svg { display: block; }
 
 /* Footer signature: big wordmark, the dot drops in when it scrolls into view */
 .signature { margin: 0 0 28px; line-height: 1; }
+.signature-link { display: inline-block; text-decoration: none; border-radius: 12px; -webkit-tap-highlight-color: transparent; }
 .wm-big { font-size: clamp(72px, 19vw, 210px); cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .js .wm-big .dot { opacity: 0; }
 .js .wm-big.live .dot { opacity: 1; animation: drop 1.4s .1s both; }

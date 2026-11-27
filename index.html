@@ -20,12 +20,12 @@
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header" id="top">
+  <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="#top" aria-label="Effuxion, back to top">
+      <a class="brand" href="#top"><span class="sr-only">Effuxion, back to top</span>
         <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
           <g class="mk">
             <path class="arc" pathLength="1" d="M7 5Q25 16 7 27"/>
@@ -280,7 +280,7 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p class="signature" aria-hidden="true"><span class="wm wm-big">effux<span class="i">ı<span class="dot"></span><span class="ring"></span></span>on</span></p>
+      <p class="signature"><a class="signature-link" href="#top"><span class="sr-only">Effuxion, back to top</span><span class="wm wm-big" aria-hidden="true">effux<span class="i">ı<span class="dot"></span><span class="ring"></span></span>on</span></a></p>
       <div class="foot">
         <p>Effect + Fusion</p>
         <p>© <span id="year">2026</span> Effuxion</p>
