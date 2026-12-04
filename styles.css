@@ -245,11 +245,6 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; }
 
 .about { display: grid; grid-template-columns: 1fr 1.1fr; gap: 64px; }
 .about-body p { color: var(--ink-2); font-size: 18px; }
-.about-body p + p { margin-top: 18px; }
-.facts { display: grid; grid-template-columns: repeat(3, 1fr); margin: 40px 0 0; border-top: 1px solid var(--line); }
-.facts div { padding-top: 20px; }
-.facts dt { font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .12em; }
-.facts dd { margin: 6px 0 0; font-size: 20px; font-weight: 600; letter-spacing: -0.02em; }
 
 .faq { display: grid; grid-template-columns: 1fr 1.4fr; gap: 64px; }
 .faq .section-head { margin: 0; }
@@ -322,7 +317,6 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; }
   .section { padding: 80px 0; }
   .cards, .tiers, .steps, .principles { grid-template-columns: 1fr; }
   .card { padding: 28px 24px; }
-  .facts dd { font-size: 17px; }
   .contact { padding: 96px 0; }
   .site-footer { padding-top: 56px; }
 }
